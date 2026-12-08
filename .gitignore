@@ -62,3 +62,4 @@ os_thread_test
 /downloads
 /Qt
 version.h
+*.bak
